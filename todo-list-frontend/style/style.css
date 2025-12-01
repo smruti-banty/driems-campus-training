@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+:root {
+    --primary-color: #021526;
+    --secondary-color: #03346E;
+    --utility-one-color: #6EACDA;
+    --utility-two-color: #E2E2B6;
+    color-scheme: dark white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: "Lato", sans-serif;
+     display: grid;
+     place-content: center;
+     min-height: 100vh;
+}
+
+
+.box {
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.766);
+    box-shadow: 20px 10px 10px rgba(0, 0, 0, 0.7);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.box .body {
+    margin-top: 2rem;
+}
+
+.box .body .content-box {
+     background-color: var(--primary-color);
+     padding: 0.8rem;
+     border-radius: 0.8rem;
+     display: flex;
+     gap: 1rem;
+     margin-bottom: 1rem;
+}
